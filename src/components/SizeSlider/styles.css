@@ -1,0 +1,11 @@
+.qr-slider {
+  width: 100%;
+  cursor: pointer;
+  accent-color: #5046e5;
+}
+
+.slider-value {
+  font-size: 13px;
+  font-weight: 600;
+  color: #5046e5;
+}

@@ -1,0 +1,36 @@
+.preview-box {
+  width: 100%;
+  border: 1px solid #e4e4e7;
+  border-radius: 14px;
+  background: #fafafa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+  transition: min-height 0.2s;
+}
+
+.qr-canvas {
+  display: inline-flex;
+  border-radius: 8px;
+  overflow: hidden;
+  padding: 16px;
+}
+
+.qr-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  color: #71717a;
+}
+
+.placeholder-text {
+  font-size: 13px;
+  color: #a1a1aa;
+}
+
+.placeholder-icon {
+  opacity: 0.25;
+}

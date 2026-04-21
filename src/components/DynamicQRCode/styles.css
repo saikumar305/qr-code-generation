@@ -1,0 +1,149 @@
+.qr-root {
+  font-family: "DM Sans", "Helvetica Neue", sans-serif;
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  color: #111;
+}
+
+.qr-header {
+  margin-bottom: 1.75rem;
+}
+
+.qr-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+
+.qr-subtitle {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #71717a;
+}
+
+.qr-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.qr-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.qr-preview-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  position: sticky;
+  top: 1rem;
+}
+
+/* Shared field / label used by all sub-components */
+.qr-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.qr-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #3f3f46;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.qr-textarea {
+  font-family: "DM Sans", "Helvetica Neue", sans-serif;
+  font-size: 14px;
+  padding: 10px 12px;
+  border: 1px solid #e4e4e7;
+  border-radius: 10px;
+  background: #fff;
+  color: #111;
+  resize: vertical;
+  outline: none;
+  line-height: 1.5;
+  transition: border-color 0.15s;
+}
+
+.char-count-ok {
+  font-size: 12px;
+  color: #a1a1aa;
+  font-weight: 400;
+}
+
+.char-count-warn {
+  font-size: 12px;
+  color: #ef4444;
+  font-weight: 500;
+}
+
+.qr-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.btn-primary {
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  background: #5046e5;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btn-secondary {
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 500;
+  border: 1px solid #e4e4e7;
+  border-radius: 10px;
+  background: #fff;
+  color: #111;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btn-disabled {
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 500;
+  border: 1px solid #e4e4e7;
+  border-radius: 10px;
+  background: #f4f4f5;
+  color: #a1a1aa;
+  cursor: not-allowed;
+}
+
+.status-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0 4px;
+}
+
+.ready-badge {
+  font-size: 12px;
+  color: #16a34a;
+  font-weight: 500;
+}
+
+.dim-text {
+  font-size: 12px;
+  color: #a1a1aa;
+}

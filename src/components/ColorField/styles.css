@@ -1,0 +1,27 @@
+.color-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.color-swatch {
+  width: 40px;
+  height: 36px;
+  border: 1px solid #e4e4e7;
+  border-radius: 8px;
+  background: transparent;
+  cursor: pointer;
+  padding: 2px;
+}
+
+.hex-input {
+  flex: 1;
+  font-family: "DM Mono", "Courier New", monospace;
+  font-size: 13px;
+  padding: 8px 10px;
+  border: 1px solid #e4e4e7;
+  border-radius: 10px;
+  background: #fff;
+  color: #111;
+  outline: none;
+}
